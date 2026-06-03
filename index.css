@@ -5,9 +5,17 @@
 }
 
 .body-index {
-    background-image: url(assets);
+    background-image: url(assets/Hora-da-Aventura-Wallpapers-entre-na-aventura-com-finn-e-jake-1068x641.jpg.webp);
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
     background-attachment: fixed
+}
+
+
+.body-index h1 {
+    background-position: ;
+}
+.body-index p {
+    position: unset;
 }
