@@ -3,3 +3,23 @@
     padding: 0;
     box-sizing: border-box;
 }
+
+.body-segunda-pagina {
+    background-image: url(assets/ben-0-original-animated-series.avif);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.h1-segunda-pagina {
+    text-align: center;
+    text-decoration: none;
+    color: rgb(0, 255, 0);
+}
+.p-segunda-pagina {
+    text-align: center;
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    margin: 20px;
+}

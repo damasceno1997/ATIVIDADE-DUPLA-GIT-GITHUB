@@ -14,8 +14,10 @@
 
 
 .body-index h1 {
-    background-position: ;
+    background-position:
+
 }
+
 .body-index p {
-    position: unset;
+    background-position: unset;
 }
